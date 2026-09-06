@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>My Portfolio</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- Home Section -->
+   <section id="home">
+
+    <div class="home-text">
+        <h1>Hello, I'm Waseem Raza</h1>
+
+        <h3>BCA Student & Aspiring Web Developer</h3>
+
+        <p>
+            Hello, I'm Waseem Raza, a BCA student at Pandit Prithi Nath
+            (PPN). I am interested in web development, programming,
+            graphic designing, and video editing. I enjoy learning
+            new technologies and creating creative and useful digital
+            projects. This portfolio showcases my educational
+            background, skills, and projects that I have worked on.
+        </p>
+    </div>
+
+    <div class="profile">
+        <img src="images/profile.jpg" alt="Profile Photo">
+    </div>
+
+</section>
+
+
+   <!-- Education Section -->
+<section id="education">
+    <h2>Educational Qualifications</h2>
+
+    <div class="education-container">
+
+        <div class="education-card">
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p>Pandit Prithi Nath (PPN)</p>
+            <p>2nd Year</p>
+        </div>
+
+        <div class="education-card">
+            <h3>Higher Secondary</h3>
+            <p>Manbodhan Prasad Public School</p>
+            <p>2025</p>
+        </div>
+
+        <div class="education-card">
+            <h3>Secondary School</h3>
+            <p>Manbodhan Prasad Public School</p>
+            <p>2023</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Skills Section -->
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">Python</div>
+        <div class="skill-card">Video Editing</div>
+        <div class="skill-card">MS Word</div>
+        <div class="skill-card">MS Office</div>
+        <div class="skill-card">PowerPoint</div>
+        <div class="skill-card">Graphic Designing</div>
+
+    </div>
+</section>
+
+
+<!-- Projects Section -->
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A personal portfolio website created using HTML,
+                CSS and JavaScript to showcase my education,
+                skills and projects.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Student Registration Form</h3>
+            <p>
+                A student registration form created using HTML
+                and CSS with JavaScript form validation for
+                different input fields.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>College Website</h3>
+            <p>
+                A website about my college created using HTML,
+                showcasing information about the college,
+                its facilities and other important details.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+    <!-- Contact Section -->
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+            <span class="error" id="nameError"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="text" id="email" placeholder="Enter your email">
+            <span class="error" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="mobile">Mobile Number</label>
+            <input type="text" id="mobile" placeholder="Enter your mobile number">
+            <span class="error" id="mobileError"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Enter your message"></textarea>
+            <span class="error" id="messageError"></span>
+        </div>
+
+        <button type="submit">Send Message</button>
+
+        <p id="successMessage"></p>
+
+    </form>
+</section>
+    
+    <!-- Footer -->
+<footer>
+    <p>© 2026 Waseem Raza. All Rights Reserved.</p>
+</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
